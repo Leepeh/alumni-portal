@@ -113,7 +113,7 @@ EMAIL_USE_TLS = True
 DEFAULT_FROM_EMAIL = os.environ.get("DEFAULT_FROM_EMAIL", "club@example.ru")
 
 # Сведения для подвала сайта
-PORTAL_AUTHOR = os.environ.get("PORTAL_AUTHOR", "ФИО автора")
+PORTAL_AUTHOR = os.environ.get("PORTAL_AUTHOR", "Нестеренко Вероника")
 PORTAL_NAME = "Клуб выпускников МУИВ"
 
 if not DEBUG:
